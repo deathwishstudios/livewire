@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.137**, Port 80: the first town, a canyon of lit windows, opens beyond your front door.
+**Latest: v0.0.138**, a fix so Transfer a save finds your old game, and each version unzips into its own folder. Includes Port 80, the first town (v0.0.137).
 
-- **[Download Livewire v0.0.137.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.137/Livewire%20v0.0.137.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.137.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.137/Livewire%20v0.0.137.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.137](builds/v0.0.137/README.md)**
+- **[Download Livewire v0.0.138.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.138/Livewire%20v0.0.138.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.138.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.138/Livewire%20v0.0.138.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.138](builds/v0.0.138/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.138 | Fix: each version unzips into its own folder, and Transfer a save finds old versions beside it | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.138/Livewire%20v0.0.138.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.138/Livewire%20v0.0.138.exe) · [notes](builds/v0.0.138/README.md) |
 | v0.0.137 | Port 80, the first town: the canyon, its stores and bank, bridges, data lifts, the test gate | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.137/Livewire%20v0.0.137.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.137/Livewire%20v0.0.137.exe) · [notes](builds/v0.0.137/README.md) |
 | v0.0.136 | New combat music, Cyber Flow; ability-hand fixes round 2 | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.136/Livewire%20v0.0.136.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.136/Livewire%20v0.0.136.exe) · [notes](builds/v0.0.136/README.md) |
 | v0.0.135 | The animation round: hands, fists, pointing, a glyph hammer | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.exe) · [notes](builds/v0.0.135/README.md) |
@@ -33,7 +34,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 ## Run it
 
-1. Unzip **Livewire vX.zip** into its own folder.
+1. Unzip **Livewire vX.zip**. From v0.0.138 it unzips into its own folder named with the version (**Livewire vX**).
 2. Start it:
    - **Windows:** double-click `livewire.exe`.
    - **Linux:** run `./play.sh`.
