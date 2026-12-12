@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.135**, the animation round: every ability's hand reworked from the testers' notes.
+**Latest: v0.0.136**, new combat music (Cyber Flow) and a second round of ability-hand fixes from the testers.
 
-- **[Download Livewire v0.0.135.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.135.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.135](builds/v0.0.135/README.md)**
+- **[Download Livewire v0.0.136.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.136/Livewire%20v0.0.136.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.136.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.136/Livewire%20v0.0.136.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.136](builds/v0.0.136/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.136 | New combat music, Cyber Flow; ability-hand fixes round 2 | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.136/Livewire%20v0.0.136.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.136/Livewire%20v0.0.136.exe) · [notes](builds/v0.0.136/README.md) |
 | v0.0.135 | The animation round: hands, fists, pointing, a glyph hammer | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.exe) · [notes](builds/v0.0.135/README.md) |
 | v0.0.134 | Bug fix: Stand still dummies no longer use movement abilities | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.134/Livewire%20v0.0.134.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.134/Livewire%20v0.0.134.exe) · [notes](builds/v0.0.134/README.md) |
 | v0.0.133 | First Capture, Boot and Death sequences | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.133/Livewire%20v0.0.133.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.133/Livewire%20v0.0.133.exe) · [notes](builds/v0.0.133/README.md) |
