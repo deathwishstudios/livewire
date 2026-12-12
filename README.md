@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/deathwish-studios-logo.png" alt="Deathwish Studios" width="320">
+</p>
+
 # Livewire
 
 **by Deathwish Studios**
