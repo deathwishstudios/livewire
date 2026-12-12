@@ -1,2 +1,31 @@
-# livewire
-Livewire by Deathwish Studios: game builds and updates
+# Livewire
+
+**by Deathwish Studios**
+
+A first-person game drawn entirely in ASCII glyphs, in its own window: fast, airborne lock-on combat in a digital world, with skills you level from 1 to 99.
+
+> Livewire is an early test build. Expect rough edges, and expect things to change between versions.
+
+## Download
+
+Every version is on the **[Releases page](../../releases)**, newest at the top. Each one has:
+
+- **Livewire vX.zip**: the full game, for Windows, Linux and macOS.
+- **Livewire vX.exe**: the Windows game on its own, if you already have the folder.
+- Notes on what's new in that version.
+
+## Run it
+
+1. Unzip **Livewire vX.zip** into its own folder.
+2. Start it:
+   - **Windows:** double-click `livewire.exe`.
+   - **Linux:** run `./play.sh`.
+   - **macOS:** run `play.command` (it builds the game the first time, which needs Rust from rustup.rs).
+
+## Bring your save to a new version
+
+Each version keeps its saves in its own folder. Unzip the new version **beside** the old one, then choose **Load Game → Transfer a save** and pick your game.
+
+## Controls
+
+Press **H** in game for the controls. The main menu's **Updates** screen lists everything that changed, version by version.
