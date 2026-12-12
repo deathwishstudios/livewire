@@ -8,11 +8,19 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-Every version is on the **[Releases page](../../releases)**, newest at the top. Each one has:
+**Latest: v0.0.132**, the magic update (every spell part is in).
 
-- **Livewire vX.zip**: the full game, for Windows, Linux and macOS.
-- **Livewire vX.exe**: the Windows game on its own, if you already have the folder.
-- Notes on what's new in that version.
+- **[Download Livewire v0.0.132.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.132/Livewire%20v0.0.132.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.132.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.132/Livewire%20v0.0.132.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.132](builds/v0.0.132/README.md)**
+
+## All versions
+
+Every version lives in the [builds](builds) folder, each with its zip, exe and notes.
+
+| Version | What's new | Download |
+|---|---|---|
+| v0.0.132 | Remote, Swarm and Void: every spell part is in | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.132/Livewire%20v0.0.132.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.132/Livewire%20v0.0.132.exe) · [notes](builds/v0.0.132/README.md) |
 
 ## Run it
 
