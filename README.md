@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.134**, a tester bug fix: dummies set to stand still now stay still.
+**Latest: v0.0.135**, the animation round: every ability's hand reworked from the testers' notes.
 
-- **[Download Livewire v0.0.134.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.134/Livewire%20v0.0.134.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.134.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.134/Livewire%20v0.0.134.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.134](builds/v0.0.134/README.md)**
+- **[Download Livewire v0.0.135.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.135.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.135](builds/v0.0.135/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.135 | The animation round: hands, fists, pointing, a glyph hammer | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.135/Livewire%20v0.0.135.exe) · [notes](builds/v0.0.135/README.md) |
 | v0.0.134 | Bug fix: Stand still dummies no longer use movement abilities | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.134/Livewire%20v0.0.134.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.134/Livewire%20v0.0.134.exe) · [notes](builds/v0.0.134/README.md) |
 | v0.0.133 | First Capture, Boot and Death sequences | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.133/Livewire%20v0.0.133.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.133/Livewire%20v0.0.133.exe) · [notes](builds/v0.0.133/README.md) |
 | v0.0.132 | Remote, Swarm and Void: every spell part is in | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.132/Livewire%20v0.0.132.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.132/Livewire%20v0.0.132.exe) · [notes](builds/v0.0.132/README.md) |
