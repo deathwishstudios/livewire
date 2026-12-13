@@ -1,6 +1,6 @@
 # Livewire v0.0.142
 
-The area travel map, after Daggerfall Online's: look down on Port 80 from above, click a spot, and travel there fast.
+The area travel map: look down on Port 80 from above, click a spot, and travel there fast.
 
 ## New in v0.0.142
 
