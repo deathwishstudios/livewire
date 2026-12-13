@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.139**, a fix for the freeze partway through the Boot Sequence. Includes Port 80, the first town (v0.0.137), and the save transfer fix (v0.0.138).
+**Latest: v0.0.140**, Port 80 rebuilt: a ring canyon round a great block of rock, a court inside it with fire escapes and balconies, and the Digital Garden in the middle.
 
-- **[Download Livewire v0.0.139.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.139/Livewire%20v0.0.139.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.139.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.139/Livewire%20v0.0.139.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.139](builds/v0.0.139/README.md)**
+- **[Download Livewire v0.0.140.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.140/Livewire%20v0.0.140.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.140.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.140/Livewire%20v0.0.140.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.140](builds/v0.0.140/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.140 | Port 80 rebuilt: the ring, the court, the Digital Garden, the Darknet Broker's crevice | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.140/Livewire%20v0.0.140.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.140/Livewire%20v0.0.140.exe) · [notes](builds/v0.0.140/README.md) |
 | v0.0.139 | Fix: no more freeze partway through the Boot Sequence | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.139/Livewire%20v0.0.139.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.139/Livewire%20v0.0.139.exe) · [notes](builds/v0.0.139/README.md) |
 | v0.0.138 | Fix: each version unzips into its own folder, and Transfer a save finds old versions beside it | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.138/Livewire%20v0.0.138.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.138/Livewire%20v0.0.138.exe) · [notes](builds/v0.0.138/README.md) |
 | v0.0.137 | Port 80, the first town: the canyon, its stores and bank, bridges, data lifts, the test gate | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.137/Livewire%20v0.0.137.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.137/Livewire%20v0.0.137.exe) · [notes](builds/v0.0.137/README.md) |
