@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.149**: the graphics card puts each frame on the screen itself (with a Vsync setting, on by default), rays cross open air faster, and Livewire reconnects to the card after a driver reset. Recommended for everyone.
+**Latest: v0.0.150**: graphics presets (Low to Ultra), a Recommend settings button that suggests one (you choose), a Max frame rate setting, lighter use of the graphics card's memory, and efficiency mode while alt-tabbed. Recommended for everyone.
 
-- **[Download Livewire v0.0.149.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.149/Livewire%20v0.0.149.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.149.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.149/Livewire%20v0.0.149.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.149](builds/v0.0.149/README.md)**
+- **[Download Livewire v0.0.150.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.150.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.150](builds/v0.0.150/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.150 | Presets Low to Ultra, Recommend settings, Max frame rate, lighter on card memory, efficiency mode when alt-tabbed | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.exe) · [notes](builds/v0.0.150/README.md) |
 | v0.0.149 | The card shows the frames (Vsync setting); faster across open air; reconnects after a driver reset | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.149/Livewire%20v0.0.149.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.149/Livewire%20v0.0.149.exe) · [notes](builds/v0.0.149/README.md) |
 | v0.0.148 | The graphics card draws the whole picture; the guard never changes your settings, it holds the game back instead | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.148/Livewire%20v0.0.148.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.148/Livewire%20v0.0.148.exe) · [notes](builds/v0.0.148/README.md) |
 | v0.0.147 | A CPU budget: half the processor at most, half the cores, F9 shows what is drawing and the CPU share | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.147/Livewire%20v0.0.147.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.147/Livewire%20v0.0.147.exe) · [notes](builds/v0.0.147/README.md) |
