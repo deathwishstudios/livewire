@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.142**, the area travel map: look down on Port 80 from above, click a spot and travel there fast. Includes Routing and the garden course (v0.0.141) and Port 80 rebuilt (v0.0.140).
+**Latest: v0.0.143**, a fix: holding the middle mouse button now turns the area travel map's view. Includes the area travel map (v0.0.142), Routing and the garden course (v0.0.141) and Port 80 rebuilt (v0.0.140).
 
-- **[Download Livewire v0.0.142.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.142/Livewire%20v0.0.142.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.142.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.142/Livewire%20v0.0.142.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.142](builds/v0.0.142/README.md)**
+- **[Download Livewire v0.0.143.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.143/Livewire%20v0.0.143.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.143.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.143/Livewire%20v0.0.143.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.143](builds/v0.0.143/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.143 | Fix: holding the middle mouse button turns the area travel map's view | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.143/Livewire%20v0.0.143.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.143/Livewire%20v0.0.143.exe) · [notes](builds/v0.0.143/README.md) |
 | v0.0.142 | The area travel map: V then O, look down on town, click to travel fast along the Roads or Free | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.142/Livewire%20v0.0.142.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.142/Livewire%20v0.0.142.exe) · [notes](builds/v0.0.142/README.md) |
 | v0.0.141 | Routing trains: XP for getting around, the ring course round the garden's tree, travel speeds by level | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.141/Livewire%20v0.0.141.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.141/Livewire%20v0.0.141.exe) · [notes](builds/v0.0.141/README.md) |
 | v0.0.140 | Port 80 rebuilt: the ring, the court, the Digital Garden, the Darknet Broker's crevice | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.140/Livewire%20v0.0.140.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.140/Livewire%20v0.0.140.exe) · [notes](builds/v0.0.140/README.md) |
