@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.161**: an Encyclopedia tab in the bag (and on the main and pause menus) with every item, place and word in the game and how to get each one, with search. Recommended for everyone.
+**Latest: v0.0.162**: tester fixes (roofs fit their houses, more and easier-to-see shoals, arm and wrist movement when gathering) and a clearer Encyclopedia search with keywords. Recommended for everyone.
 
-- **[Download Livewire v0.0.161.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.161/Livewire%20v0.0.161.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.161.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.161/Livewire%20v0.0.161.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.161](builds/v0.0.161/README.md)**
+- **[Download Livewire v0.0.162.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.162/Livewire%20v0.0.162.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.162.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.162/Livewire%20v0.0.162.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.162](builds/v0.0.162/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.162 | Roofs fit their houses; more, bigger shoals; arm and wrist gathering moves; clearer Encyclopedia search with keywords | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.162/Livewire%20v0.0.162.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.162/Livewire%20v0.0.162.exe) · [notes](builds/v0.0.162/README.md) |
 | v0.0.161 | Encyclopedia: every item, place and word with how to get it, searchable (bag tab, main and pause menus) | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.161/Livewire%20v0.0.161.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.161/Livewire%20v0.0.161.exe) · [notes](builds/v0.0.161/README.md) |
 | v0.0.160 | Block, spell suppression, all and max resistance, Buffer recharge; stat tiers T1-T3; slot odds; one-piece stats; four tagged orbs | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.160/Livewire%20v0.0.160.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.160/Livewire%20v0.0.160.exe) · [notes](builds/v0.0.160/README.md) |
 | v0.0.159 | Ten more stats (fire rate, reach, lock-on, leech, thorns, stun); style-weighted rolls; Armour, Evasion, Warding; crafting yards by the banks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.159/Livewire%20v0.0.159.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.159/Livewire%20v0.0.159.exe) · [notes](builds/v0.0.159/README.md) |
