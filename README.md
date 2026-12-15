@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.158**: more gear stats. Rolled stats are now prefixes and suffixes (blue items wear their names, yellow ones get random names), ten new stats including a Buffer shield and resistances, boots and gloves, and a built-in stat on every base. Recommended for everyone.
+**Latest: v0.0.159**: ten more gear stats (fire rate, melee reach, lock-on, leech, thorns, stun and more), stats that keep to their style, Armour, Evasion and Warding Defences, and crafting yards by the banks in Port 80 and the mall. Recommended for everyone.
 
-- **[Download Livewire v0.0.158.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.158/Livewire%20v0.0.158.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.158.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.158/Livewire%20v0.0.158.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.158](builds/v0.0.158/README.md)**
+- **[Download Livewire v0.0.159.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.159/Livewire%20v0.0.159.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.159.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.159/Livewire%20v0.0.159.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.159](builds/v0.0.159/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.159 | Ten more stats (fire rate, reach, lock-on, leech, thorns, stun); style-weighted rolls; Armour, Evasion, Warding; crafting yards by the banks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.159/Livewire%20v0.0.159.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.159/Livewire%20v0.0.159.exe) · [notes](builds/v0.0.159/README.md) |
 | v0.0.158 | Prefixes and suffixes; ten new stats (Buffer shield, dodge, resistances); boots and gloves; built-in stats | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.158/Livewire%20v0.0.158.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.158/Livewire%20v0.0.158.exe) · [notes](builds/v0.0.158/README.md) |
 | v0.0.157 | Crafting stations in the Neighbourhood; gear with rolled stats (blue, yellow, orange); ten orbs to change the rolls | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.157/Livewire%20v0.0.157.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.157/Livewire%20v0.0.157.exe) · [notes](builds/v0.0.157/README.md) |
 | v0.0.156 | Tester fixes: pointer at the bank; Emergency Buffer, Hot Swap, Kernel Smash, Kinetic Slam hands; travel map names stack | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.156/Livewire%20v0.0.156.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.156/Livewire%20v0.0.156.exe) · [notes](builds/v0.0.156/README.md) |
