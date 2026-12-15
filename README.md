@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.168**: Hacking: crack smart locks and doorbell cams on the Neighbourhood's houses with a probe-and-dial lock pick, or brute force them. Recommended for everyone.
+**Latest: v0.0.169**: Architecture: get a plot from the Root Directory and build rooms and furniture on it in first-person build mode. Recommended for everyone.
 
-- **[Download Livewire v0.0.168.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.168.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.168](builds/v0.0.168/README.md)**
+- **[Download Livewire v0.0.169.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.169.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.169](builds/v0.0.169/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.169 | Architecture: your plot, build mode (walls, floors, doors, windows, roofs, furniture), sawbench planks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.exe) · [notes](builds/v0.0.169/README.md) |
 | v0.0.168 | Hacking: smart locks and doorbell cams, probe-and-dial cracking, brute force, bypass probes at the anvil | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.exe) · [notes](builds/v0.0.168/README.md) |
 | v0.0.167 | Rooftop run for Routing: drainpipe, catwalks, cables, packet jumps and a gutter, XP per obstacle and a lap bonus | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.167/Livewire%20v0.0.167.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.167/Livewire%20v0.0.167.exe) · [notes](builds/v0.0.167/README.md) |
 | v0.0.166 | Tester fixes: shop fronts and counters usable along their whole front; cable vines along their whole length | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.166/Livewire%20v0.0.166.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.166/Livewire%20v0.0.166.exe) · [notes](builds/v0.0.166/README.md) |
