@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.152**: Free travel on the area travel map now flies around whatever is in the way instead of switching to the Roads. Recommended for everyone.
+**Latest: v0.0.153**: the Neighbourhood, the first of the level 1 to 10 zones, straight out of Port 80's bottom-right way out, plus an Active area setting. Recommended for everyone.
 
-- **[Download Livewire v0.0.152.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.152.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.152](builds/v0.0.152/README.md)**
+- **[Download Livewire v0.0.153.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.153/Livewire%20v0.0.153.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.153.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.153/Livewire%20v0.0.153.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.153](builds/v0.0.153/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.153 | The Neighbourhood (the first level 1 to 10 zone, seamless from Port 80); Active area setting | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.153/Livewire%20v0.0.153.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.153/Livewire%20v0.0.153.exe) · [notes](builds/v0.0.153/README.md) |
 | v0.0.152 | Fix: Free travel flies around obstacles instead of switching to the Roads | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.exe) · [notes](builds/v0.0.152/README.md) |
 | v0.0.151 | Settings: trace part of the picture (Half/Quarter) and cached lighting, both off by default | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.151/Livewire%20v0.0.151.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.151/Livewire%20v0.0.151.exe) · [notes](builds/v0.0.151/README.md) |
 | v0.0.150 | Presets Low to Ultra, Recommend settings, Max frame rate, lighter on card memory, efficiency mode when alt-tabbed | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.exe) · [notes](builds/v0.0.150/README.md) |
