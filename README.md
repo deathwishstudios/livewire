@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.164**: a turn-based crafting game for every recipe (quality raises base stats by up to 20%), crafting tools and stats, gathering abilities, and a relaxed setting with no minigames. Recommended for everyone.
+**Latest: v0.0.165**: merge three copies of a piece into a +1 (up to +9, +10% stats each), a Resource Bag where materials stack without limit, and loot graves when you crash. Recommended for everyone.
 
-- **[Download Livewire v0.0.164.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.164/Livewire%20v0.0.164.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.164.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.164/Livewire%20v0.0.164.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.164](builds/v0.0.164/README.md)**
+- **[Download Livewire v0.0.165.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.165/Livewire%20v0.0.165.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.165.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.165/Livewire%20v0.0.165.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.165](builds/v0.0.165/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.165 | Merging +1 to +9 (+10% stats per step); Resource Bag (unlimited, no slots); loot graves on crash, on the area travel map; orb message and code knife fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.165/Livewire%20v0.0.165.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.165/Livewire%20v0.0.165.exe) · [notes](builds/v0.0.165/README.md) |
 | v0.0.164 | Turn-based crafting game with abilities and quality (+20% base stats); crafting tools and stats; gathering ring abilities and milestones; Relaxed skilling setting | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.164/Livewire%20v0.0.164.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.164/Livewire%20v0.0.164.exe) · [notes](builds/v0.0.164/README.md) |
 | v0.0.163 | Stealth and x2 hits; Stealth stat; gathering tools that roll stats; the Copper Field skilling outfit | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.163/Livewire%20v0.0.163.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.163/Livewire%20v0.0.163.exe) · [notes](builds/v0.0.163/README.md) |
 | v0.0.162 | Roofs fit their houses; more, bigger shoals; arm and wrist gathering moves; clearer Encyclopedia search with keywords | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.162/Livewire%20v0.0.162.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.162/Livewire%20v0.0.162.exe) · [notes](builds/v0.0.162/README.md) |
