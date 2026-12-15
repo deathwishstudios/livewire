@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.155**: gathering in the Neighbourhood. Mine, chop and catch packets to level Data Mining, Code Harvesting and Packet Sniffing, with a free gathering kit in every save. Recommended for everyone.
+**Latest: v0.0.156**: tester fixes. The mouse pointer shows at the bank, Emergency Buffer, Hot Swap, Kernel Smash and Kinetic Slam have reshaped hands, and names on the area travel map stack instead of overlapping. Recommended for everyone.
 
-- **[Download Livewire v0.0.155.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.155/Livewire%20v0.0.155.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.155.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.155/Livewire%20v0.0.155.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.155](builds/v0.0.155/README.md)**
+- **[Download Livewire v0.0.156.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.156/Livewire%20v0.0.156.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.156.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.156/Livewire%20v0.0.156.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.156](builds/v0.0.156/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.156 | Tester fixes: pointer at the bank; Emergency Buffer, Hot Swap, Kernel Smash, Kinetic Slam hands; travel map names stack | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.156/Livewire%20v0.0.156.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.156/Livewire%20v0.0.156.exe) · [notes](builds/v0.0.156/README.md) |
 | v0.0.155 | Gathering in the Neighbourhood: Data Mining, Code Harvesting and Packet Sniffing, the ring, a free kit | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.155/Livewire%20v0.0.155.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.155/Livewire%20v0.0.155.exe) · [notes](builds/v0.0.155/README.md) |
 | v0.0.154 | A 28-slot bag with right-click menus; the bank (tabs, search, placeholders); the Neighbourhood strip mall | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.154/Livewire%20v0.0.154.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.154/Livewire%20v0.0.154.exe) · [notes](builds/v0.0.154/README.md) |
 | v0.0.153 | The Neighbourhood (the first level 1 to 10 zone, seamless from Port 80); Active area setting | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.153/Livewire%20v0.0.153.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.153/Livewire%20v0.0.153.exe) · [notes](builds/v0.0.153/README.md) |
