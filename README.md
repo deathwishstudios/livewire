@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.151**: two new graphics card settings, trace part of the picture each frame (Half or Quarter) and cached lighting, both off by default. Recommended for everyone.
+**Latest: v0.0.152**: Free travel on the area travel map now flies around whatever is in the way instead of switching to the Roads. Recommended for everyone.
 
-- **[Download Livewire v0.0.151.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.151/Livewire%20v0.0.151.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.151.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.151/Livewire%20v0.0.151.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.151](builds/v0.0.151/README.md)**
+- **[Download Livewire v0.0.152.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.152.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.152](builds/v0.0.152/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.152 | Fix: Free travel flies around obstacles instead of switching to the Roads | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.152/Livewire%20v0.0.152.exe) · [notes](builds/v0.0.152/README.md) |
 | v0.0.151 | Settings: trace part of the picture (Half/Quarter) and cached lighting, both off by default | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.151/Livewire%20v0.0.151.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.151/Livewire%20v0.0.151.exe) · [notes](builds/v0.0.151/README.md) |
 | v0.0.150 | Presets Low to Ultra, Recommend settings, Max frame rate, lighter on card memory, efficiency mode when alt-tabbed | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.150/Livewire%20v0.0.150.exe) · [notes](builds/v0.0.150/README.md) |
 | v0.0.149 | The card shows the frames (Vsync setting); faster across open air; reconnects after a driver reset | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.149/Livewire%20v0.0.149.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.149/Livewire%20v0.0.149.exe) · [notes](builds/v0.0.149/README.md) |
