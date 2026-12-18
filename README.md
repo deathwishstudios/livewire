@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.170**: Mobs: rogue AI packs at four danger spots in the Neighbourhood, with rarities, modifiers, kill XP and loot boxes. Recommended for everyone.
+**Latest: v0.0.171**: Build a real wooden house: thin wall panels on tile edges, sloped and pitched roofs, stairs to a second storey, a see-through ghost of each piece, furniture on half tiles and a lighter build mode. Plus a zipline home at the end of the rooftop run, a clearer crafting screen that shows what you have, and firmer tool grips. Recommended for everyone.
 
-- **[Download Livewire v0.0.170.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.170/Livewire%20v0.0.170.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.170.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.170/Livewire%20v0.0.170.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.170](builds/v0.0.170/README.md)**
+- **[Download Livewire v0.0.171.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.171.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.171](builds/v0.0.171/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.171 | Tester fixes: wooden wall panels, doorway fixed, sloped roofs, second storey, build ghost, half-tile furniture, zipline home, crafting screen, firmer grips | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.exe) · [notes](builds/v0.0.171/README.md) |
 | v0.0.170 | Mobs: rogue AI at four Neighbourhood danger spots; common, magic, rare and legendary packs with modifiers; kill XP; loot boxes with beams | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.170/Livewire%20v0.0.170.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.170/Livewire%20v0.0.170.exe) · [notes](builds/v0.0.170/README.md) |
 | v0.0.169 | Architecture: your plot, build mode (walls, floors, doors, windows, roofs, furniture), sawbench planks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.exe) · [notes](builds/v0.0.169/README.md) |
 | v0.0.168 | Hacking: smart locks and doorbell cams, probe-and-dial cracking, brute force, bypass probes at the anvil | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.exe) · [notes](builds/v0.0.168/README.md) |
