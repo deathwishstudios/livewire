@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.169**: Architecture: get a plot from the Root Directory and build rooms and furniture on it in first-person build mode. Recommended for everyone.
+**Latest: v0.0.172**: The hacking dial now shows where the lock must turn to: an OPEN mark at the end of a track that lights up as the lock turns, with a percent. Plus everything from v0.0.171: wooden wall panels, sloped roofs, a second storey, a build ghost, a zipline home, a clearer crafting screen and firmer grips. Recommended for everyone.
 
-- **[Download Livewire v0.0.169.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.169.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.169](builds/v0.0.169/README.md)**
+- **[Download Livewire v0.0.172.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.172.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.172](builds/v0.0.172/README.md)**
 
 ## All versions
 
@@ -24,6 +24,9 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.172 | Hacking dial shows how far the lock must turn (OPEN mark, lighting track, percent) | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.exe) · [notes](builds/v0.0.172/README.md) |
+| v0.0.171 | Tester fixes: wooden wall panels, doorway fixed, sloped roofs, second storey, build ghost, half-tile furniture, zipline home, crafting screen, firmer grips | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.exe) · [notes](builds/v0.0.171/README.md) |
+| v0.0.170 | Mobs: rogue AI at four Neighbourhood danger spots; common, magic, rare and legendary packs with modifiers; kill XP; loot boxes with beams | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.170/Livewire%20v0.0.170.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.170/Livewire%20v0.0.170.exe) · [notes](builds/v0.0.170/README.md) |
 | v0.0.169 | Architecture: your plot, build mode (walls, floors, doors, windows, roofs, furniture), sawbench planks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.169/Livewire%20v0.0.169.exe) · [notes](builds/v0.0.169/README.md) |
 | v0.0.168 | Hacking: smart locks and doorbell cams, probe-and-dial cracking, brute force, bypass probes at the anvil | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.168/Livewire%20v0.0.168.exe) · [notes](builds/v0.0.168/README.md) |
 | v0.0.167 | Rooftop run for Routing: drainpipe, catwalks, cables, packet jumps and a gutter, XP per obstacle and a lap bonus | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.167/Livewire%20v0.0.167.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.167/Livewire%20v0.0.167.exe) · [notes](builds/v0.0.167/README.md) |
