@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.173**: 13 new mobs made of internet beings, rolled from the zone's pool with 8 new modifiers; Execution at the SysAdmin Terminal (kill tasks and bounties); the Toolkit, Data Dump and Energy Exchange buy and sell; the Darknet Broker opens to a cracked hatch. Recommended for everyone.
+**Latest: v0.0.174**: Mobs fight in the air: most fly with you and keep up, ground turrets fire up at you, and every mob has its own move plus 2 or 3 signature attacks and bullet patterns, with solid new looks. Recommended for everyone.
 
-- **[Download Livewire v0.0.173.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.173/Livewire%20v0.0.173.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.173.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.173/Livewire%20v0.0.173.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.173](builds/v0.0.173/README.md)**
+- **[Download Livewire v0.0.174.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.174.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.174](builds/v0.0.174/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.174 | Mobs fight in the air: a move and 2-3 signature attacks each, readable glowing shots, solid looks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.exe) · [notes](builds/v0.0.174/README.md) |
 | v0.0.173 | The Neighbourhood finished: 13 new mobs, zone pools, 8 modifiers, Execution tasks and bounties, stores that buy and sell, the Darknet Broker | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.173/Livewire%20v0.0.173.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.173/Livewire%20v0.0.173.exe) · [notes](builds/v0.0.173/README.md) |
 | v0.0.172 | Hacking dial shows how far the lock must turn (OPEN mark, lighting track, percent) | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.exe) · [notes](builds/v0.0.172/README.md) |
 | v0.0.171 | Tester fixes: wooden wall panels, doorway fixed, sloped roofs, second storey, build ghost, half-tile furniture, zipline home, crafting screen, firmer grips | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.171/Livewire%20v0.0.171.exe) · [notes](builds/v0.0.171/README.md) |
