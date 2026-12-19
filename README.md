@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.174**: Mobs fight in the air: most fly with you and keep up, ground turrets fire up at you, and every mob has its own move plus 2 or 3 signature attacks and bullet patterns, with solid new looks. Recommended for everyone.
+**Latest: v0.0.175**: Watch Daemons guard the strip mall (a mob they hit gives no XP or loot), a new mob (the Lurker, shadows of people walking the streets), the Deepfake wears a borrowed face, every mob turns up in its own kind of place, mobs leave you be while you skill, and a leash. Recommended for everyone.
 
-- **[Download Livewire v0.0.174.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.174.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.174](builds/v0.0.174/README.md)**
+- **[Download Livewire v0.0.175.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.175/Livewire%20v0.0.175.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.175.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.175/Livewire%20v0.0.175.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.175](builds/v0.0.175/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.175 | Watch Daemons guard the mall, the Lurker (14th mob), the Deepfake's borrowed face, mobs in their own places, skilling in peace, the leash | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.175/Livewire%20v0.0.175.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.175/Livewire%20v0.0.175.exe) · [notes](builds/v0.0.175/README.md) |
 | v0.0.174 | Mobs fight in the air: a move and 2-3 signature attacks each, readable glowing shots, solid looks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.exe) · [notes](builds/v0.0.174/README.md) |
 | v0.0.173 | The Neighbourhood finished: 13 new mobs, zone pools, 8 modifiers, Execution tasks and bounties, stores that buy and sell, the Darknet Broker | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.173/Livewire%20v0.0.173.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.173/Livewire%20v0.0.173.exe) · [notes](builds/v0.0.173/README.md) |
 | v0.0.172 | Hacking dial shows how far the lock must turn (OPEN mark, lighting track, percent) | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.172/Livewire%20v0.0.172.exe) · [notes](builds/v0.0.172/README.md) |
