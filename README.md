@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.176**: The School opens: the first dungeon, with rolled rooms, six School-only mobs to farm, the Proctor boss, green set gear and four uniques. Recommended for everyone.
+**Latest: v0.0.177**: The School turns strange: some rooms stand upside down or on their sides, everything inside is stretched like pulled putty, and a long list of tester fixes. Recommended for everyone.
 
-- **[Download Livewire v0.0.176.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.176/Livewire%20v0.0.176.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.176.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.176/Livewire%20v0.0.176.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.176](builds/v0.0.176/README.md)**
+- **[Download Livewire v0.0.177.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.177/Livewire%20v0.0.177.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.177.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.177/Livewire%20v0.0.177.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.177](builds/v0.0.177/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.177 | The School turned and stretched, plus tester fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.177/Livewire%20v0.0.177.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.177/Livewire%20v0.0.177.exe) · [notes](builds/v0.0.177/README.md) |
 | v0.0.176 | The School: the first dungeon (rolled rooms, 6 School-only mobs, the Proctor, green set gear, uniques) | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.176/Livewire%20v0.0.176.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.176/Livewire%20v0.0.176.exe) · [notes](builds/v0.0.176/README.md) |
 | v0.0.175 | Watch Daemons guard the mall, the Lurker (14th mob), the Deepfake's borrowed face, mobs in their own places, skilling in peace, the leash | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.175/Livewire%20v0.0.175.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.175/Livewire%20v0.0.175.exe) · [notes](builds/v0.0.175/README.md) |
 | v0.0.174 | Mobs fight in the air: a move and 2-3 signature attacks each, readable glowing shots, solid looks | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.174/Livewire%20v0.0.174.exe) · [notes](builds/v0.0.174/README.md) |
