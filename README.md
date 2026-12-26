@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.178**: The Watching Sky guards the stores: four huge eyes in the night. The Blur, The Strings and The Pinned Thing bring three mobs new nightmare looks, the Apartment runs quicker, and a very long list of fixes makes everything clearer. Recommended for everyone.
+**Latest: v0.0.179**: Fights are quick, hard and easier to follow: mobs die in a few hits and really hurt you, glow in their rarity's colour, and fire bullets you can read. Recommended for everyone.
 
-- **[Download Livewire v0.0.178.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.178.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.178](builds/v0.0.178/README.md)**
+- **[Download Livewire v0.0.179.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.179/Livewire%20v0.0.179.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.179.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.179/Livewire%20v0.0.179.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.179](builds/v0.0.179/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.179 | Quick, hard fights you can follow: hits to kill by rarity, glowing outlines, readable bullets, new Orange attacks, weaknesses | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.179/Livewire%20v0.0.179.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.179/Livewire%20v0.0.179.exe) · [notes](builds/v0.0.179/README.md) |
 | v0.0.178 | The Watching Sky over the stores, The Blur, The Strings and The Pinned Thing, a quicker Apartment, and a long list of fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.exe) · [notes](builds/v0.0.178/README.md) |
 | v0.0.177 | The School turned and stretched, plus tester fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.177/Livewire%20v0.0.177.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.177/Livewire%20v0.0.177.exe) · [notes](builds/v0.0.177/README.md) |
 | v0.0.176 | The School: the first dungeon (rolled rooms, 6 School-only mobs, the Proctor, green set gear, uniques) | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.176/Livewire%20v0.0.176.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.176/Livewire%20v0.0.176.exe) · [notes](builds/v0.0.176/README.md) |
