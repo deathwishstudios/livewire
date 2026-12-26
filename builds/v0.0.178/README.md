@@ -1,0 +1,116 @@
+# Livewire v0.0.178
+
+The Watching Sky guards the stores, three mobs get new nightmare looks, the Apartment runs quicker, and a very long list of fixes.
+
+## New in v0.0.178
+
+- **The Watching Sky guards the strip mall.** The Watch Daemons are gone, long coats, lanterns and all. In their place, a few stars hang too low over the stores. Come near and they slide apart into four huge eyes, blacker than the sky behind them, that follow you wherever you go. They never harm you.
+- **The Blur replaces the Captcha Warden**, which is gone from the game: a tall dark shape your mind can't finish drawing, slipping apart sideways in bands. It shrugs off most damage; every few seconds it comes clear for a moment, whole and still with its mark wide open: hit it then. Attacks: Scan Lines, Interference, Dropped Frame; move: Skip.
+- **The Strings** (the Botnet's new look): limp dark shapes jerked about by threads that end in the air just above them, and a great knot of threads that pulls them all. Destroy the knot and every one of them drops.
+- **The Pinned Thing** (the School's Sandbox Sample): something opened up, pinned out flat, labelled, and still working. It throws its own pins: Pin Ring, Pinned Down, Loose Pin; move: Tear Loose. No longer giant-sized.
+- **Aim at the middle:** locks, homing shots, swings and dashes go for a tall mob's middle, not its feet, and reach wide ones at their edge.
+- **No hits through shelves:** you can't lock on to an enemy through a bookshelf or any other solid thing. Tall stacks of books and lockers in the School stop enemy shots as well.
+- **Feet on the tables:** the School's walking mobs step up onto benches, tables and counters instead of standing stuck in them.
+- **Small fixes:** the World Map says when the area travel map can't open, flying off the bottom of the city gets a message, the arrow keys and Enter work an item's right-click menu, a crash closes any open store or terminal window, and moving yourself on the area travel map says that it stopped your journey.
+- **Names you can read:** enemy names and numbers sit on a small dark plate, bars in a crowd don't cover nearer names, and place names stay out from under the travel map's panel.
+- **Esc means back:** one press leaves the Encyclopedia, even in the middle of a search.
+- **Clearer build outlines:** solid lines, stairs that look like steps, and the text box out of the way at the top of the screen.
+- **Into the School:** going in no longer makes the game hitch.
+- **Nothing over their names:** the LEVEL UP box and INCOMING warnings never cover an enemy's name, and damage numbers stack instead of overlapping.
+- **Flickers, never gone:** an enemy about to blink away flickers in pieces instead of vanishing whole.
+- **Search the whole book:** an Encyclopedia search looks in every section, the picked one first.
+- **Easier to follow:** the School's welcome goes once you turn or walk off, Kernel Cache and Packet Drop say how they differ, and long lists have a scroll bar.
+- **The wheel goes the right way:** wheel down goes down the list in the stores, the Data Dump, the crafting stations and the build bar too.
+- **Read the whole entry:** long Encyclopedia entries scroll (wheel over the text, or Page Up/Down).
+- **Sell without slips:** sold-out lines stay put, so the same key never sells something else.
+- **Why it paid nothing:** finishing an enemy the Watching Sky has burned says so.
+- **Small windows:** the title hint and Display settings fit at 1024x768; unbuilt weapons are dim on the shelves.
+- **A railing that holds:** the walkways' railings stop you walking off; jump or fly over.
+- **Finding your way on the map:** Your plot always shows, with an arrow at the edge; WASD says when a building is in the way.
+- **To the very edge:** the rooftop run's prompts stay right to the edge.
+- **Says what it does:** true lock counts, what bare hands train, and where withdrawn materials go.
+- **The corner map goes away:** it no longer sticks on in Port 80.
+- **Towers that stay put:** far things melt into the haze, and no longer float or vanish as you look up and down.
+- **Along the whole counter:** the Colosseum's stalls answer from one end to the other.
+- **A few more words:** the spell compiler keeps the name you gave; bigger help text on a big screen.
+- **Carry on a journey:** a stopped journey on the area travel map has a CARRY ON button, and a stray click no longer ends one.
+- **Clear answers:** the spell compiler, the SysAdmin Terminal's rewards and the wall outline in build mode say what they mean.
+- **Burned away for good:** an enemy the Watching Sky burns takes its shots with it, and every hit on you is said.
+- **Warnings and doors:** arrows never cover the word INCOMING, and a held key no longer bounces you through School doors.
+- **Safe behind a bookcase:** an enemy behind a tall School bookcase can't put its shots beside you.
+- **Asked first:** dropping a whole stack or a piece of gear asks first, and Enter works straight away in the right-click menu.
+- **Last small things:** no line in the Neighbourhood's sky, the press E label stays clear of the bars, and no empty crash cache on Hard.
+- **The sword goes round houses:** its dash to a locked enemy hops fences and stops at houses, so you can't end up inside one.
+- **Falls and style:** the message after a long fall says where you are, and the attack style text is easier to read.
+- **Easier to read:** bigger, brighter key hints, a worn total in plain words, and whole skill names in the smallest window.
+- **Nothing in the way:** XP pop-ups keep off the loadout wheel, damage numbers sit beside an enemy's health, far-off store names share one label, and E too far from a School door says so.
+- **You on the map:** the area travel map always marks where you are.
+- **Leave means leave:** Enter on the spell compiler's Leave button closes it, and the Hard crash penalty says you keep your 3 best pieces.
+- **Finding what you dropped:** the Hard crash cache is on the area travel map, and one press of E takes it and a loot grave beside it.
+- **Easier reading:** bigger ability, spell, item, spell compiler and area travel map text, and XP pop-ups keep clear of the INCOMING warnings.
+- **Ground wireframe:** a tile that shows its wireframe is a thin outline, not a black hole.
+- **Pulse:** the starting ability, once called Test Pulse.
+- **Shops over pop-ups:** XP pop-ups stay off an open store counter.
+- **Library shelves:** the School's Library on its side has books down to the floor.
+- **Crowds of shots:** many big shots up close are drawn smaller, so they don't fill the screen.
+- **Bigger labels:** press E labels, inventory tabs and inventory messages.
+- **Names on the map:** two names in a corner of the travel map never land on each other.
+- **Bars above their heads:** enemy health bars stay off faces up close.
+- **Bigger build bar:** in big letters at 1280x720 and up; the Equipment tab opens on your weapon.
+- **Drop asks first:** nothing is lost by a right-click and Enter.
+- **Free means free:** stores don't pay for the free test supplies.
+- **A map with places on it:** the travel map turns to where the places are.
+- **Help you can read:** a shorter help panel in big letters.
+- **Hotbars that hold:** abilities stay on the hotbar when you change weapon in the same visit to the inventory.
+- **Small truths:** Sidestepped!, Routing laps, the M key's help, long weapon descriptions and the build bar say it right.
+- **Bigger lists:** Encyclopedia lists, gear comparisons and totals in big letters.
+- **Room beside a post:** mobs held off by you step beside a post or wall, not into it.
+- **Your own keys:** the travel map's hints follow the keys you've set.
+- **Where your grave went:** a crash over open sky says where your loot grave landed.
+- **One height of letters:** long names and notes in narrow letters, not tiny ones.
+- **Exit asks first:** *Exit without saving* asks once before closing the game.
+- **Doors that say so:** the prompt says open or close the door.
+- **E closes The Repository:** like the stores.
+- **Clearer Gear tab:** no red losses with nothing to compare; roomier totals.
+- **Sidestepped by you:** only when you moved out of the way yourself.
+- **Health over messages:** enemies' health stays clear of the message line.
+- **Lines at the top:** the lap, crash cache and loot grave lines keep off the level-up banner and the corner map.
+- **Courses:** a missed Routing ring says which way it is, and the map stays shut on a rooftop run obstacle.
+- **Clear words in a fight:** reflected hits count on their own, and the Watching Sky says when it starts burning an enemy near you.
+- **Keys you can see:** number keys on the SysAdmin Terminal's buttons, Q/E on every bag tab, Keybinds messages inside their box.
+- **Outside your door:** closing the area travel map in a doorway leaves you beside it.
+- **The blade you bought:** its picture matches the one in your hand; clearer colours, totals and costs.
+- **Out of the pond:** you can walk straight out of the Neighbourhood's pond.
+- **Clearer warnings:** at most eight INCOMING arrows at once, never on top of each other; messages in small windows match the other text.
+- **The top of the sky:** flying very high over the Neighbourhood stops you instead of throwing you down; in the city, a message says when you've looped from top to bottom.
+- **Out of each other's way:** Updates details, long messages, the attack style's name and a taken bounty's line no longer overlap things.
+- **Names over heads:** an enemy's name and life bar stand over its head, not across its face.
+- **Colosseum map:** the corner map (M) shows the whole arena and where you are in it.
+- **What they stare at burns.** A mob that comes onto the mall's ground gets an eye of its own: it opens on it, its threads turn red, its pupil shrinks to a point, and the mob burns out of the world. The eyes never leave the sky. A mob they've burned still gives **no XP, no Execution credit and no loot**.
+- **Guards that reach their mark.** The old guards aimed for a mob at the wrong height, so most mobs that wandered onto the car park got past them. The eyes look right at what they burn, on the ground, on a roof or in the air.
+- **Encyclopedia:** Watch Daemons are now The Watching Sky, with a new entry. The School's mobs and the Proctor say they're found in the School. Clicking the search box, or just typing, starts a new search.
+- **Whole descriptions:** the weapon, armour and magic stalls show an item's whole description, and the spell compiler's messages and hints fit their window.
+- **Selling scrolls:** the stores' lists scroll with the mouse wheel or the arrows.
+- **Area travel map:** click a building and you travel to the nearest clear spot beside it, facing open ground, and stay there when you close the map. The tiles to go no longer touch the STOP button.
+- **True colours:** cold spells, decoys and the casting hand's light were a pale green when a graphics card drew them. They have their own colours again.
+- **Burned mobs are said:** every mob the eyes burn away gets a message, and being hit no longer wipes it off the screen. Where one eye hangs behind another, only the one with a clear view of you opens.
+- **XP pop-ups out of the way:** they rise up the other side of the screen while an enemy is in their way, and never cover the School's door tags or the graphics hint after a reboot.
+- **Clearer directions:** an empty Spellbook names both places with a spell compiler, and the School's welcome message is always the same text size.
+- **No split-second knockouts:** shots landing within half a second of each other count as one moment, so a volley can't take more than 40% of your Bandwidth at once.
+- **Rooftop run:** a lap shows how far along you are, and says when it's over.
+- **Bounties:** taking one tells you how far away it waits and which way, and a message says when it's near.
+- **Danger spots:** travelling straight into one, or clearing one and staying, no longer leaves it empty; its enemies come out a few seconds later, away from you.
+- **Know your store:** a store's window says which store you are in.
+- **Gathering ring in view:** the timing ring stays clear of the bars at the bottom.
+- **Spellbook:** the same spell under the same name is kept once.
+- **Unfinished weapons:** ones marked "Not built yet" (now the Mainframe Mauls too) can be read about at the stalls but not taken.
+- **The Apartment runs quicker:** looking at the thing in the chair took far longer to draw than the rest of the room, most of all at 2px. Each dot now passes over the pieces it can't touch. Nothing looks any different.
+- **A clear way out:** the cardboard box on the corner of the Apartment's hall, right on the way to the front door, is gone.
+- **Clear of the level-up box:** INCOMING tags and mob names no longer clash with it.
+- **Text that fits:** stall messages, bounty lines and compiler parts keep one text size, and the Repository's messages and small stack counts stay inside their boxes.
+- **Small fixes:** the SysAdmin Terminal's lines are one text size; small mobs no longer stand with their tops inside a porch or eave.
+
+## Download
+
+- [Livewire v0.0.178.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.zip): the full game, for Windows, Linux and macOS.
+- [Livewire v0.0.178.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.exe): the Windows game on its own, if you already have the folder.
