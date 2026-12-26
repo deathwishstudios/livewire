@@ -2,6 +2,8 @@
 
 Hacking finds things nothing else does, and the Darknet Broker deals in Gravesalt, a made-up currency inside the game.
 
+> **Gravesalt ($GRAVESALT) is a fictional coin that DOES NOT exist.** It is a currency for this game's setting. As of making this, there is NO real coin that this is in ANY way connected to, and there are ZERO plans for one in the future. It is only a fictional coin for a fictional setting.
+
 ## New in v0.0.182
 
 Cracking locks and cams finds things nothing else does, and the Darknet Broker
