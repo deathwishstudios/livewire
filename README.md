@@ -12,11 +12,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.180**: Five of the Neighbourhood's mobs are drawn anew, as what they really do on the internet, dreamed: The Shrinking Room, The Crack, The Doubling, It's Closer and Under the Floor. Rarity outlines are thin lines now. Recommended for everyone.
+**Latest: v0.0.181**: The School's Two-Factor, Stale Cache and Bounceback are drawn anew as school nightmares: Late, No Seat and No Way Out, with signs you can read across a fight. One Enter puts gear on, and the world fills the whole window at every cell size. Recommended for everyone.
 
-- **[Download Livewire v0.0.180.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.180/Livewire%20v0.0.180.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.180.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.180/Livewire%20v0.0.180.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.180](builds/v0.0.180/README.md)**
+- **[Download Livewire v0.0.181.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.181/Livewire%20v0.0.181.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.181.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.181/Livewire%20v0.0.181.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.181](builds/v0.0.181/README.md)**
 
 ## All versions
 
@@ -24,6 +24,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.181 | New School nightmares: the Two-Factor, Stale Cache and Bounceback are Late, No Seat and No Way Out; quicker gear keys, no black edges | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.181/Livewire%20v0.0.181.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.181/Livewire%20v0.0.181.exe) · [notes](builds/v0.0.181/README.md) |
 | v0.0.180 | Five new nightmares: the Antivirus Patrol, Web Crawler, Spambot, Tracking Cookie and Packet Worm look like what they do, dreamed; thinner rarity outlines | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.180/Livewire%20v0.0.180.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.180/Livewire%20v0.0.180.exe) · [notes](builds/v0.0.180/README.md) |
 | v0.0.179 | Quick, hard fights you can follow: hits to kill by rarity, glowing outlines, readable bullets, new Orange attacks, weaknesses | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.179/Livewire%20v0.0.179.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.179/Livewire%20v0.0.179.exe) · [notes](builds/v0.0.179/README.md) |
 | v0.0.178 | The Watching Sky over the stores, The Blur, The Strings and The Pinned Thing, a quicker Apartment, and a long list of fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.178/Livewire%20v0.0.178.exe) · [notes](builds/v0.0.178/README.md) |
