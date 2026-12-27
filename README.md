@@ -14,11 +14,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.184**: The game draws faster, Port 80's streets most of all, with the same picture. Free travel finds the short way through the city, and the travel map and build mode are easier to read. Recommended for everyone.
+**Latest: v0.0.185**: Locked houses: from Hacking 10, crack one of three houses in the Neighbourhood and go inside. Each hides one of three strange rooms, with a stash, furniture and sneaky gear found nowhere else. Recommended for everyone.
 
-- **[Download Livewire v0.0.184.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.184/Livewire%20v0.0.184.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.184.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.184/Livewire%20v0.0.184.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.184](builds/v0.0.184/README.md)**
+- **[Download Livewire v0.0.185.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.185/Livewire%20v0.0.185.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.185.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.185/Livewire%20v0.0.185.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.185](builds/v0.0.185/README.md)**
 
 ## All versions
 
@@ -26,6 +26,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.185 | Locked houses you go inside, three strange rooms with stashes, house furniture, and three pieces of sneaky gear | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.185/Livewire%20v0.0.185.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.185/Livewire%20v0.0.185.exe) · [notes](builds/v0.0.185/README.md) |
 | v0.0.184 | Faster drawing with the same picture, much shorter Free travel, clearer travel map and build mode, and a Notices page on the main menu | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.184/Livewire%20v0.0.184.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.184/Livewire%20v0.0.184.exe) · [notes](builds/v0.0.184/README.md) |
 | v0.0.183 | Secret places for Hacking: locked stashes, six hidden backdoors, three hidden rooms with gifts and daily stashes, three new rings, and the Broker's map tip | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.183/Livewire%20v0.0.183.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.183/Livewire%20v0.0.183.exe) · [notes](builds/v0.0.183/README.md) |
 | v0.0.182 | Hacking pays its own way: stolen data, blueprints, the Ghost outfit and better probes; the Darknet Broker and Gravesalt, a fictional in-game coin that does not exist in real life | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.182/Livewire%20v0.0.182.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.182/Livewire%20v0.0.182.exe) · [notes](builds/v0.0.182/README.md) |
