@@ -14,11 +14,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.186**: The School is finished: the Proctor has a new look, every School part makes a supply and a piece of gear, and the Front Hall has a stash, a task board and a trophy board. Recommended for everyone.
+**Latest: v0.0.187**: The hidden rooms' three secret bosses, one always home behind a red-edged keyhole, with special pieces and trophies to win. Recommended for everyone.
 
-- **[Download Livewire v0.0.186.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.186/Livewire%20v0.0.186.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.186.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.186/Livewire%20v0.0.186.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.186](builds/v0.0.186/README.md)**
+- **[Download Livewire v0.0.187.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.187/Livewire%20v0.0.187.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.187.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.187/Livewire%20v0.0.187.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.187](builds/v0.0.187/README.md)**
 
 ## All versions
 
@@ -26,6 +26,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.187 | The hidden rooms' three secret bosses, their special pieces and trophies, and small School fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.187/Livewire%20v0.0.187.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.187/Livewire%20v0.0.187.exe) · [notes](builds/v0.0.187/README.md) |
 | v0.0.186 | The School, finished | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.186/Livewire%20v0.0.186.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.186/Livewire%20v0.0.186.exe) · [notes](builds/v0.0.186/README.md) |
 | v0.0.185 | Locked houses you go inside, three strange rooms with stashes, house furniture, and three pieces of sneaky gear | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.185/Livewire%20v0.0.185.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.185/Livewire%20v0.0.185.exe) · [notes](builds/v0.0.185/README.md) |
 | v0.0.184 | Faster drawing with the same picture, much shorter Free travel, clearer travel map and build mode, and a Notices page on the main menu | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.184/Livewire%20v0.0.184.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.184/Livewire%20v0.0.184.exe) · [notes](builds/v0.0.184/README.md) |
