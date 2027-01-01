@@ -1,5 +1,7 @@
 # Livewire v0.0.178
 
+> **KNOWN CRASH: don't use this version.** The game hard crashes as soon as you leave your apartment through the portal. The game was still showing the "Press E" label for your front door as you went through the portal, and looked for that door in Port 80, where it doesn't exist. **Fixed in [v0.0.188](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.zip):** please use that version or a newer one.
+
 The Watching Sky guards the stores, three mobs get new nightmare looks, the Apartment runs quicker, and a very long list of fixes.
 
 ## New in v0.0.178

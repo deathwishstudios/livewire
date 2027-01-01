@@ -1,5 +1,7 @@
 # Livewire v0.0.183
 
+> **KNOWN CRASH: don't use this version.** The game hard crashes as soon as you leave your apartment through the portal. The game was still showing the "Press E" label for your front door as you went through the portal, and looked for that door in Port 80, where it doesn't exist. **Fixed in [v0.0.188](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.zip):** please use that version or a newer one.
+
 Hacking gets you into places nothing else does: locked stashes, hidden backdoors and three hidden rooms.
 
 > **Gravesalt ($GRAVESALT) is a fictional coin that DOES NOT exist.** It is a currency for this game's setting. As of making this, there is NO real coin that this is in ANY way connected to, and there are ZERO plans for one in the future. It is only a fictional coin for a fictional setting.
