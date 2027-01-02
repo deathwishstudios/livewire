@@ -28,7 +28,7 @@ The Neighbourhood's third dungeon is on fire, and you have to find the door.
 - **Small words:** Clicking a probe says it's for locks, and the Toolkit's top line fits its window.
 - **Smoother first start:** If your graphics card takes a while to start, the city no longer arrives in one long frame.
 - **One name for the hatch:** The locked hatch is called that everywhere now. Before, the lock screen called it the Darknet hatch.
-- **Prompts where you look:** Shops, hatches, Gravesalt machines and the boards in a dungeon's first room only offer themselves while you're facing them, not with your back to them.
+- **Prompts where you look:** Shops, hatches, swap machines and the boards in a dungeon's first room only offer themselves while you're facing them, not with your back to them.
 - **New plants look new:** A plant you've just put in is a small shoot in a little heap of soil, and a Copper Root stays down in the soil until it's grown.
 - **Encyclopedia:** Pages for the Back Rooms, its mobs, parts, supplies and gear, and its sets and uniques on the pages for those.
 
