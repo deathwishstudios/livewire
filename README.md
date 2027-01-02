@@ -14,11 +14,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.188**: Fixes the crash when you leave your apartment through the portal, which every version from v0.0.178 to v0.0.187 had, and the blank window that play.bat left open. Recommended for everyone.
+**Latest: v0.0.189**: Seeding, a new skill for growing things on your own plot; all-new crafting, made in steps, where anything can come out rare; and the Night Fair, the Neighbourhood's second dungeon. Recommended for everyone.
 
-- **[Download Livewire v0.0.188.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.188.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.188](builds/v0.0.188/README.md)**
+- **[Download Livewire v0.0.189.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.189/Livewire%20v0.0.189.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.189.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.189/Livewire%20v0.0.189.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.189](builds/v0.0.189/README.md)**
 
 ## All versions
 
@@ -28,6 +28,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.189 | Seeding, crafting made in steps with a rarity roll, two skilling outfits, The Host, and the Night Fair: a second dungeon with six new mobs and a boss | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.189/Livewire%20v0.0.189.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.189/Livewire%20v0.0.189.exe) · [notes](builds/v0.0.189/README.md) |
 | v0.0.188 | The apartment crash, fixed: leaving through the front door's portal no longer crashes the game; no more blank window | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.exe) · [notes](builds/v0.0.188/README.md) |
 | v0.0.187 | **Crashes when you leave the apartment, fixed in v0.0.188.** The hidden rooms' three secret bosses, their special pieces and trophies, and small School fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.187/Livewire%20v0.0.187.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.187/Livewire%20v0.0.187.exe) · [notes](builds/v0.0.187/README.md) |
 | v0.0.186 | **Crashes when you leave the apartment, fixed in v0.0.188.** The School, finished | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.186/Livewire%20v0.0.186.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.186/Livewire%20v0.0.186.exe) · [notes](builds/v0.0.186/README.md) |
