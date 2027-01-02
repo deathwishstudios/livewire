@@ -14,11 +14,11 @@ A first-person game drawn entirely in ASCII glyphs, in its own window: fast, air
 
 ## Download
 
-**Latest: v0.0.190**: Every shop at the strip mall and in Port 80 is a place of its own now, with an open door and somebody waiting inside, and Script Kiddies is hidden round the back of the mall. Recommended for everyone.
+**Latest: v0.0.191**: The Back Rooms: the Neighbourhood's third dungeon, for levels 11 to 15, behind the one front door that is standing open. Eight rooms on fire, six new mobs, the Kernel Panic, four uniques and five green sets. Also more hit points as you level, packs of mobs that run at the safe places, and the testers' small fixes. Recommended for everyone.
 
-- **[Download Livewire v0.0.190.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.190/Livewire%20v0.0.190.zip)**: the full game, for Windows, Linux and macOS.
-- **[Download Livewire v0.0.190.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.190/Livewire%20v0.0.190.exe)**: the Windows game on its own, if you already have the folder.
-- **[What's new in v0.0.190](builds/v0.0.190/README.md)**
+- **[Download Livewire v0.0.191.zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.191/Livewire%20v0.0.191.zip)**: the full game, for Windows, Linux and macOS.
+- **[Download Livewire v0.0.191.exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.191/Livewire%20v0.0.191.exe)**: the Windows game on its own, if you already have the folder.
+- **[What's new in v0.0.191](builds/v0.0.191/README.md)**
 
 ## All versions
 
@@ -28,6 +28,7 @@ Every version lives in the [builds](builds) folder, each with its zip, exe and n
 
 | Version | What's new | Download |
 |---|---|---|
+| v0.0.191 | The Back Rooms: a hidden third dungeon on fire, with six new mobs, a boss and its drops, and the testers' small fixes | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.191/Livewire%20v0.0.191.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.191/Livewire%20v0.0.191.exe) · [notes](builds/v0.0.191/README.md) |
 | v0.0.190 | Every shop has its own look at the strip mall and in Port 80, with counters you walk up to inside, and Script Kiddies hidden round the back | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.190/Livewire%20v0.0.190.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.190/Livewire%20v0.0.190.exe) · [notes](builds/v0.0.190/README.md) |
 | v0.0.189 | Seeding, crafting made in steps with a rarity roll, two skilling outfits, The Host, and the Night Fair: a second dungeon with six new mobs and a boss | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.189/Livewire%20v0.0.189.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.189/Livewire%20v0.0.189.exe) · [notes](builds/v0.0.189/README.md) |
 | v0.0.188 | The apartment crash, fixed: leaving through the front door's portal no longer crashes the game; no more blank window | [zip](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.zip) · [exe](https://github.com/deathwishstudios/livewire/raw/main/builds/v0.0.188/Livewire%20v0.0.188.exe) · [notes](builds/v0.0.188/README.md) |
